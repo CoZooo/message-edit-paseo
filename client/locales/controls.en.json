@@ -1,0 +1,30 @@
+{
+  "editMessage": "Edit message",
+  "finishEditing": "Finish or cancel the current edit first.",
+  "settings": {
+    "title": "Message editing",
+    "loading": "Loading settings…",
+    "location": "Edit location",
+    "hint": "Composer uses the message box at the bottom of the chat.",
+    "composer": "Composer",
+    "panel": "Separate panel",
+    "inline": "Inline",
+    "invalid": "The saved edit location is invalid.",
+    "reset": "Use composer",
+    "loadFailed": "Couldn’t load the edit location.",
+    "retry": "Retry",
+    "saveFailed": "Couldn’t save the edit location. Reload settings and try again.",
+    "reload": "Reload"
+  },
+  "attachments": {
+    "image": "Image",
+    "file": "File",
+    "text": "Attached text",
+    "imageLabel": "Image: {{name}}",
+    "fileLabel": "File: {{name}}",
+    "textLabel": "Attached text: {{name}}",
+    "close": "Close image preview",
+    "unavailable": "Preview unavailable. The original image will still be checked before sending.",
+    "loading": "Loading image…"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "edit-and-resend",
+  "name": "Edit and resend",
+  "description": "Edit a sent message and resend it with its attachments in the current chat or a new one.",
+  "media": ["assets/composer.png", "assets/panel.png"],
+  "translations": {
+    "zh-CN": {
+      "name": "编辑并重发",
+      "description": "修改已发送的消息，带上原附件，在当前对话中重发或另开新对话。",
+      "media": ["assets/composer.zh-CN.png", "assets/panel.zh-CN.png"]
+    }
+  },
+  "requirements": { "paseo": ">=0.23.0" }
+}

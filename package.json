@@ -1,0 +1,55 @@
+{
+  "name": "message-edit-paseo",
+  "version": "1.0.0",
+  "description": "Edit a sent message and resend it with its attachments in the current chat or a new one.",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CoZooo/message-edit-paseo.git"
+  },
+  "homepage": "https://github.com/CoZooo/message-edit-paseo#readme",
+  "bugs": {
+    "url": "https://github.com/CoZooo/message-edit-paseo/issues"
+  },
+  "keywords": ["paseo", "paseo-plugin", "edit-message", "resend"],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "files": [
+    "paseo-plugin.json",
+    "README.md",
+    "README.en.md",
+    "OVERVIEW.md",
+    "OVERVIEW.zh-CN.md",
+    "assets/*.png",
+    "index.client.tsx",
+    "index.server.ts",
+    "client/*.ts",
+    "client/*.tsx",
+    "client/locales/*.json",
+    "server/*.ts",
+    "shared/*.ts"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test 'tests/*.test.ts' 'scripts/*.test.mjs'",
+    "check": "npm run typecheck && npm test && npm run check:package",
+    "check:package": "node scripts/check-package.mjs",
+    "package": "node scripts/check-package.mjs --pack",
+    "release:prepare": "npm version --no-git-tag-version --ignore-scripts",
+    "release:preview": "node scripts/release.mjs preview",
+    "prepublishOnly": "npm run check"
+  },
+  "devDependencies": {
+    "@getpaseo/client": "0.23.0",
+    "@getpaseo/plugin": "0.23.0",
+    "@getpaseo/protocol": "0.23.0",
+    "@types/node": "^22.15.0",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "~5.9.3",
+    "zod": "4.6.7"
+  }
+}

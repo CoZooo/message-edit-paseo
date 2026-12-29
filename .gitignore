@@ -1,0 +1,13 @@
+node_modules/
+*.tgz
+dist/
+.DS_Store
+.npmrc
+.env
+.env.*
+*.log
+*.sqlite*
+*.jsonl
+.paseo/
+coverage/
+RELEASING*.md

@@ -1,0 +1,30 @@
+{
+  "editMessage": "编辑消息",
+  "finishEditing": "请先完成或取消正在编辑的消息。",
+  "settings": {
+    "title": "消息编辑",
+    "loading": "正在读取设置…",
+    "location": "编辑方式",
+    "hint": "「原对话框」使用聊天底部的输入框。",
+    "composer": "原对话框",
+    "panel": "独立面板",
+    "inline": "原消息位置",
+    "invalid": "保存的编辑方式无效",
+    "reset": "恢复原对话框",
+    "loadFailed": "无法读取编辑方式",
+    "retry": "重试",
+    "saveFailed": "保存失败，请重新读取后再试",
+    "reload": "重新读取"
+  },
+  "attachments": {
+    "image": "图片",
+    "file": "文件",
+    "text": "附加文本",
+    "imageLabel": "图片：{{name}}",
+    "fileLabel": "文件：{{name}}",
+    "textLabel": "附加文本：{{name}}",
+    "close": "关闭图片预览",
+    "unavailable": "图片预览不可用，重发时仍会核对原图。",
+    "loading": "正在加载图片…"
+  }
+}
