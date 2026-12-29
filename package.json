@@ -1,6 +1,6 @@
 {
   "name": "message-edit-paseo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Edit a sent message and resend it with its attachments in the current chat or a new one.",
   "type": "module",
   "repository": {
@@ -11,7 +11,12 @@
   "bugs": {
     "url": "https://github.com/CoZooo/message-edit-paseo/issues"
   },
-  "keywords": ["paseo", "paseo-plugin", "edit-message", "resend"],
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "edit-message",
+    "resend"
+  ],
   "publishConfig": {
     "access": "public",
     "registry": "https://registry.npmjs.org/"

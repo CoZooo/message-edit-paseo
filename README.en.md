@@ -1,4 +1,4 @@
-# Edit and resend for Paseo
+# Message Edit for Paseo
 
 [简体中文](README.md)
 
@@ -15,7 +15,7 @@ To correct a prompt or retry a failed turn, click the **pencil** below your mess
 
 On desktop or web, hover over your message and click the pencil next to Copy. By default, your message opens in the **Composer** at the bottom of the chat. Use the send arrow in the lower right. Sending successfully or canceling restores your previous text draft.
 
-Under **Plugins → Edit and resend → Edit location**, choose **Inline** or **Separate panel** to edit without using the composer. Both have their own send button. Use either if your draft already has attachments.
+Under **Plugins → Message Edit → Edit location**, choose **Inline** or **Separate panel** to edit without using the composer. Both have their own send button. Use either if your draft already has attachments.
 
 On a phone, tap **Edit message** above the composer. Use **Choose message** to search earlier message previews. In a mobile browser, you can also tap the pencil below a message.
 

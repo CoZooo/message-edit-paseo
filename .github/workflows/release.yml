@@ -1,4 +1,4 @@
-name: Release Edit and resend
+name: Release Message Edit
 
 on:
   pull_request:

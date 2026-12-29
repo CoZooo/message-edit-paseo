@@ -1,4 +1,4 @@
-# Edit and resend
+# Message Edit
 
 Correct a sent prompt or retry a failed turn without adding a second copy of the prompt to the conversation. Select the pencil below your message, review the attachments, and choose where to continue.
 
